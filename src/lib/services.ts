@@ -6,6 +6,7 @@ export type Service = {
   benefits: string[];
   formValue: string;
   icon: string;
+  image: string;
 };
 
 export const servicesIntro =
@@ -21,6 +22,7 @@ export const services: Service[] = [
     benefits: ['OBD-II code reading & diagnostics', 'Sensor replacement & calibration', 'Timing belt & chain service', 'Gasket & seal repairs', 'Performance issue resolution'],
     formValue: 'Engine Diagnostics & Repair',
     icon: 'Gauge',
+    image: '/services/service-engine-diagnostics.jpg',
   },
   {
     slug: 'brakes',
@@ -31,6 +33,7 @@ export const services: Service[] = [
     benefits: ['Brake pad & rotor replacement', 'Brake fluid flush', 'Caliper service & repair', 'ABS diagnostics', 'Complete brake system inspection'],
     formValue: 'Brake Services',
     icon: 'CircleStop',
+    image: '/services/service-brakes.jpg',
   },
   {
     slug: 'ac',
@@ -41,6 +44,7 @@ export const services: Service[] = [
     benefits: ['A/C performance check', 'Refrigerant recharge', 'Compressor repair & replacement', 'Leak detection & repair', 'Evaporator & condenser service'],
     formValue: 'Air Conditioning Services',
     icon: 'Snowflake',
+    image: '/services/service-ac.jpg',
   },
   {
     slug: 'suspension-steering',
@@ -51,6 +55,7 @@ export const services: Service[] = [
     benefits: ['Shock & strut replacement', 'Control arm & ball joint service', 'Power steering repair', 'Wheel alignment', 'Suspension inspection ($45 value)'],
     formValue: 'Suspension & Steering',
     icon: 'Settings2',
+    image: '/services/service-suspension-steering.jpg',
   },
   {
     slug: 'electrical',
@@ -61,6 +66,7 @@ export const services: Service[] = [
     benefits: ['Battery testing & replacement', 'Alternator & starter service', 'Wiring diagnostics', 'Sensor replacement', 'Lighting & accessory repair'],
     formValue: 'Electrical System Diagnostics',
     icon: 'Zap',
+    image: '/services/service-electrical.jpg',
   },
   {
     slug: 'transmission',
@@ -71,6 +77,7 @@ export const services: Service[] = [
     benefits: ['Transmission fluid service', 'Clutch repair & replacement', 'Shift solenoid replacement', 'Torque converter service', 'Complete transmission diagnostics'],
     formValue: 'Transmission Repair',
     icon: 'Cog',
+    image: '/services/service-transmission.jpg',
   },
   {
     slug: 'cooling-emissions',
@@ -81,6 +88,7 @@ export const services: Service[] = [
     benefits: ['Radiator service & replacement', 'Water pump replacement', 'Thermostat replacement', 'Emissions testing & repair', 'Coolant flush & fill'],
     formValue: 'Cooling & Emissions',
     icon: 'Thermometer',
+    image: '/services/service-cooling-emissions.jpg',
   },
   {
     slug: 'fleet',
@@ -91,6 +99,7 @@ export const services: Service[] = [
     benefits: ['Scheduled fleet maintenance', 'Multi-vehicle inspections', 'Priority scheduling', 'Ambulance & specialty vehicle service', 'Detailed service records'],
     formValue: 'Fleet Vehicle Services',
     icon: 'Truck',
+    image: '/services/service-fleet.jpg',
   },
   {
     slug: 'lift-kits',
@@ -101,6 +110,7 @@ export const services: Service[] = [
     benefits: ['Leveling kit installation', 'Full lift kit installation', 'Post-install alignment', 'Driveline angle correction', 'All major kit brands'],
     formValue: 'Leveling & Lift Kits',
     icon: 'ArrowUpFromLine',
+    image: '/services/service-lift-kits.jpg',
   },
 ];
 

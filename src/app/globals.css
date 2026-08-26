@@ -91,6 +91,23 @@
       oklch(0.06 0.02 260 / 0.85) 100%
     );
   }
+  .service-card-overlay {
+    background: linear-gradient(
+      to top,
+      oklch(0.06 0.02 260 / 0.92) 0%,
+      oklch(0.06 0.02 260 / 0.55) 45%,
+      oklch(0.06 0.02 260 / 0.25) 100%
+    );
+    transition: opacity 0.3s ease;
+  }
+  .group:hover .service-card-overlay {
+    background: linear-gradient(
+      to top,
+      oklch(0.06 0.02 260 / 0.95) 0%,
+      oklch(0.06 0.02 260 / 0.65) 50%,
+      oklch(0.06 0.02 260 / 0.35) 100%
+    );
+  }
   .prime-gradient {
     background: linear-gradient(135deg, #1B3A6B 0%, #2B5EA8 50%, #4A90D9 100%);
   }
